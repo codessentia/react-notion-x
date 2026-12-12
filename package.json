@@ -22,7 +22,7 @@
     "test:unit": "turbo test:unit",
     "release": "bumpp -r && pnpm publish -r",
     "pretest": "run-s build",
-    "preinstall": "node preinstall.js",
+    "preinstall": "npx only-allow pnpm",
     "prepare": "simple-git-hooks"
   },
   "devDependencies": {
